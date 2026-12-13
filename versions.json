@@ -33,5 +33,6 @@
   "cron-simulator": "1.0.0",
   "redpanda-connect": "4.116.1",
   "rust-rpxy": "0.14.0",
-  "open-code-review": "1.13.6"
+  "open-code-review": "1.13.6",
+  "rscode": "1.150.0.1"
 }
