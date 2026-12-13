@@ -22,8 +22,26 @@ class Rscode < Formula
   end
 
   def install
+    desktop = "com.rokartur.rscode.desktop"
+    (share/"applications").install desktop
+
     libexec.install Dir["*"]
     bin.install_symlink libexec/"rscode"
-    
+
+    inreplace share/"applications"/desktop do |s|
+      s.gsub!(/^Exec=(?:"[^"]*"|\S+)/, "Exec=#{opt_bin}/rscode")
+      s.gsub!(/^TryExec=.*$/, "TryExec=#{opt_bin}/rscode", false)
+      s.gsub!(/^Icon=.*$/, "Icon=#{opt_libexec}/rscode.png", false)
+    end
+  end
+
+  def caveats
+    <<~EOS
+      Para o RSCode aparecer no menu de aplicativos (GNOME/KDE no Ubuntu e no Fedora), rode uma vez:
+ 
+        mkdir -p ~/.local/share/applications
+        ln -sf #{opt_share}/applications/com.rokartur.rscode.desktop ~/.local/share/applications/
+        update-desktop-database ~/.local/share/applications 2>/dev/null || true
+    EOS
   end
 end
