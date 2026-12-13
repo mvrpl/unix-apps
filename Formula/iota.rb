@@ -1,7 +1,7 @@
 class Iota < Formula
   desc "Bringing the real world to Web3 with a scalable, decentralized and programmable DLT infrastructure"
   homepage "https://github.com/iotaledger/iota"
-  version "1.35.2"
+  version "1.37.0"
   license "Apache-2.0"
 
   livecheck do
@@ -22,19 +22,19 @@ class Iota < Formula
 
   if OS.linux?
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/iotaledger/iota/releases/download/v1.35.2/iota-v1.35.2-linux-arm64.tgz"
-      sha256 "1c23305a4e5cba888fef698370512a68e5d4e4e58d98deb78afdf9d8d0db4bb3"
+      url "https://github.com/iotaledger/iota/releases/download/v1.37.0/iota-v1.37.0-linux-arm64.tgz"
+      sha256 "d1b92f6378934d42b4eb3a036a2f2880178347a2424c5a6e38b552b09c887db5"
     end
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/iotaledger/iota/releases/download/v1.35.2/iota-v1.35.2-linux-x86_64.tgz"
-      sha256 "3c352b4d5058038a2fd87ba1335e5444972587233987a0ed937ca30327d72cbb"
+      url "https://github.com/iotaledger/iota/releases/download/v1.37.0/iota-v1.37.0-linux-x86_64.tgz"
+      sha256 "8369ffc37d2079fcd2b6d41edab0d15a60aed809d4459f7bb47661a96528d103"
     end
   end
 
   if OS.mac?
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/iotaledger/iota/releases/download/v1.35.2/iota-v1.35.2-macos-arm64.tgz"
-      sha256 "42a00cb9c82bbcff4524d9af7e312675d5f5753d9008e2602829379b6ce3962b"
+      url "https://github.com/iotaledger/iota/releases/download/v1.37.0/iota-v1.37.0-macos-arm64.tgz"
+      sha256 "a4e3e6b189c57f3f46418123d6d4cdb030795f1bd1da53eff4e1e806013a6ac9"
     end
   end
 
