@@ -1,8 +1,8 @@
 cask 'dockit' do
-    version "2.0.5"
-    sha256 "332ab9bbe1e1caa85179c2bf86c1815ee86154ad01e61bafbd6bece23f1083ff"
+    version "2.1.0"
+    sha256 "a60b9ce877d784c56fc764df80f91ad1125bfd786216014e36b12f4c2ab1c1e9"
 
-    url "https://github.com/geek-fun/dockit/releases/download/v2.0.5/DocKit_2.0.5_universal.dmg"
+    url "https://github.com/geek-fun/dockit/releases/download/v2.1.0/DocKit_2.1.0_universal.dmg"
     name "DocKit"
     homepage "https://dockit.geekfun.club"
     desc "NoSQL/NewSQL GUI client"
