@@ -1,8 +1,8 @@
 cask 'rscode' do
-  version "1.151.0.4"
-  sha256 "7f093ca55309f7a580dd183bdca15a8efb918dfe1631d8b0366bcb8299950ea3"
+  version "1.151.0.5"
+  sha256 "5ca6c4f791cfd3e8e1f9e1ed0463c2b95e01f5b8c295b16280d05745202a75eb"
 
-  url "https://github.com/rokartur/rscode/releases/download/v1.151.0.4/RSCode-1.151.0.4-darwin-arm64.zip"
+  url "https://github.com/rokartur/rscode/releases/download/v1.151.0.5/RSCode-1.151.0.5-darwin-arm64.zip"
   name "RSCode"
   homepage "https://rscode.app"
   desc "Visual Studio Code, rebuilt in Rust"
