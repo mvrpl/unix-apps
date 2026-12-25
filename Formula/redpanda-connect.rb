@@ -1,7 +1,7 @@
 class RedpandaConnect < Formula
   desc "Fancy stream processing made operationally mundane"
   homepage "https://docs.redpanda.com/redpanda-connect"
-  version "4.124.0"
+  version "4.125.0"
   license "Apache-2.0"
 
   livecheck do
@@ -12,23 +12,23 @@ class RedpandaConnect < Formula
 
   if OS.linux?
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-        url "https://github.com/redpanda-data/connect/releases/download/v4.124.0/redpanda-connect_4.124.0_linux_arm64.tar.gz"
-        sha256 "67c7353029f1ec2106f46bc44b9add27c07485b02c02a6a9e8d9792c2dc4dcee"
+        url "https://github.com/redpanda-data/connect/releases/download/v4.125.0/redpanda-connect_4.125.0_linux_arm64.tar.gz"
+        sha256 "b94c205e6b2a308248e4eab6aaf64061cbfed559983d157aa5f6f08274a9c454"
     end
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-        url "https://github.com/redpanda-data/connect/releases/download/v4.124.0/redpanda-connect_4.124.0_linux_amd64.tar.gz"
-        sha256 "08e2db1bc3bfc6a23759294f3a3c7a994fc34fc96f603fc5b36499f8c182cf4b"
+        url "https://github.com/redpanda-data/connect/releases/download/v4.125.0/redpanda-connect_4.125.0_linux_amd64.tar.gz"
+        sha256 "3ef41b045814c6aefd4c1c0b3f2609b035545c67b304a73749068db1e8e7abfc"
     end
   end
 
   if OS.mac?
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-        url "https://github.com/redpanda-data/connect/releases/download/v4.124.0/redpanda-connect_4.124.0_darwin_arm64.tar.gz"
-        sha256 "8dcf7201ca9338c8f9be6983b66ff69303bebdb8dd7f7617bad0df4ad4f3ab82"
+        url "https://github.com/redpanda-data/connect/releases/download/v4.125.0/redpanda-connect_4.125.0_darwin_arm64.tar.gz"
+        sha256 "9bd5fd6f4a295194e0404c180c25355979fa9d3301e49c8ec70ad2d918f7b9de"
     end
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-        url "https://github.com/redpanda-data/connect/releases/download/v4.124.0/redpanda-connect_4.124.0_darwin_amd64.tar.gz"
-        sha256 "61bd173a7b5dc82db1a4744e4d0b4e8a1018ffaaea6daada33a6d1437e19b26d"
+        url "https://github.com/redpanda-data/connect/releases/download/v4.125.0/redpanda-connect_4.125.0_darwin_amd64.tar.gz"
+        sha256 "ed1bfa644f0f19513a2de1ab6551b077a4b34efca09e44ef5c3e823fb6b00d20"
     end
   end
 
