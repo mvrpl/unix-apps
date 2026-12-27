@@ -8,6 +8,7 @@ cask 'rscode' do
   desc "Visual Studio Code, rebuilt in Rust"
 
   auto_updates true
+  depends_on arch: :arm64
 
   app "RSCode.app"
 
