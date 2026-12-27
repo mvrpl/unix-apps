@@ -26,7 +26,7 @@
   "lassie": "0.25.0",
   "tolk": "1.4.2",
   "hyperledger-fabric": "3.1.6",
-  "vixcpp": "2.5.2",
+  "vixcpp": "3.0.2",
   "spark3": "3.5.10",
   "nu-plugin-endecode": "0.113.1",
   "nu-plugin-template": "0.113.1",
