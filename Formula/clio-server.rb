@@ -1,7 +1,7 @@
 class ClioServer < Formula
   desc "An XRP Ledger API Server"
   homepage "https://github.com/XRPLF/clio"
-  version "2.8.0"
+  version "2.9.0"
   license "ISC"
 
   livecheck do
@@ -11,13 +11,13 @@ class ClioServer < Formula
   end
 
   if OS.linux?
-    url "https://github.com/XRPLF/clio/releases/download/2.8.0/clio_server_Linux_Release_gcc.zip"
-    sha256 "8710693535668c2db738f99dd626783a1f8815080e72fa80ce71560bb5403070"
+    url "https://github.com/XRPLF/clio/releases/download/2.9.0/clio_server_Linux_Release_gcc.zip"
+    sha256 "1bde2ba6c2a3bb75b94d89e061390be28cad5dda4c5d648b85984e3d9ef0a787"
   end
 
   if OS.mac?
-    url "https://github.com/XRPLF/clio/releases/download/2.8.0/clio_server_macOS_Release_apple-clang.zip"
-    sha256 "35124edcf8c05839e8878e232ae8cd897999e51dc620098fecdfb8f2980ced20"
+    url "https://github.com/XRPLF/clio/releases/download/2.9.0/clio_server_macOS_Release_apple-clang.zip"
+    sha256 "ec44fac716f634964bffe355e3f29b7845ad217303b7ff5ead5a79d2ab1a9ecb"
   end
 
   def install

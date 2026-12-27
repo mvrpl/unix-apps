@@ -1,7 +1,7 @@
 class Kssh < Formula
   desc "SSH Log-in with AWS KMS Key"
   homepage "https://github.com/mvrpl/kssh"
-  version "1.3.22"
+  version "2.0.0"
   license "MPL-2.0"
 
   livecheck do
@@ -11,19 +11,19 @@ class Kssh < Formula
   end
 
   if OS.linux? && Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-    url "https://github.com/mvrpl/kssh/releases/download/v1.3.22/kssh-linux-x64"
-    sha256 "5791513aabd73033d500bc8ed2e2975a4f1146d60a601748184337b2b4be8495"
+    url "https://github.com/mvrpl/kssh/releases/download/v2.0.0/kssh-linux-x64"
+    sha256 "6c29878892abde86b066dad183c826ed6a3b42e728fcdf1bef4e13cc12a2c613"
   end
 
   if OS.mac?
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mvrpl/kssh/releases/download/v1.3.22/kssh-macos-arm64"
-      sha256 "1b2fff5a1ba781fda451647693287748e94b1d88deca4a5e63230cdd4f922a63"
+      url "https://github.com/mvrpl/kssh/releases/download/v2.0.0/kssh-macos-arm64"
+      sha256 "3a9add3d31f3c1643679447b819697a04f18caec745ac69ad39201568fa2a4bf"
     end
 
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mvrpl/kssh/releases/download/v1.3.22/kssh-macos-x64"
-      sha256 "1b2fff5a1ba781fda451647693287748e94b1d88deca4a5e63230cdd4f922a63"
+      url "https://github.com/mvrpl/kssh/releases/download/v2.0.0/kssh-macos-x64"
+      sha256 "3a9add3d31f3c1643679447b819697a04f18caec745ac69ad39201568fa2a4bf"
     end
   end
 
