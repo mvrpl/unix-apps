@@ -7,7 +7,7 @@ cask 'rustyrar' do
   homepage "https://sujalx77.github.io/Rustyrar"
   desc "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2"
 
-  auto_updates true
+  auto_updates false
 
   app "RustyRAR.app"
 
