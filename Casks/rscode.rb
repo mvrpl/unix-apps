@@ -7,7 +7,7 @@ cask 'rscode' do
   homepage "https://rscode.app"
   desc "Visual Studio Code, rebuilt in Rust"
 
-  auto_updates true
+  auto_updates false
   depends_on arch: :arm64
 
   app "RSCode.app"
