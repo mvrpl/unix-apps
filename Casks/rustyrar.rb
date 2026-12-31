@@ -1,8 +1,8 @@
 cask 'rustyrar' do
-  version "0.3.16"
-  sha256 "91d9f85cc5a6b82dcae9d49fa1cededa6021cdd40dea47d209dfc5df2b3a9ef8"
+  version "0.3.21"
+  sha256 "567009100adb616e365ec59fa44824f27cb6ab5ae107d21770bc38646e664a50"
 
-  url "https://github.com/Sujalx77/Rustyrar/releases/download/v0.3.16/RustyRAR-v0.3.16-macos-universal.dmg"
+  url "https://github.com/Sujalx77/Rustyrar/releases/download/v0.3.21/RustyRAR-v0.3.21-macos-universal.dmg"
   name "RustyRAR"
   homepage "https://sujalx77.github.io/Rustyrar"
   desc "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2"
