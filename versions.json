@@ -34,5 +34,6 @@
   "rustyrar": "0.3.16",
   "rscode": "1.151.0.6",
   "redpanda-connect": "4.125.0",
+  "usbridge": "3.2.109",
   "rust-rpxy": "0.14.1"
 }
